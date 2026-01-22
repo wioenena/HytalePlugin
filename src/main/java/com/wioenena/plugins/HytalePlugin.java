@@ -1,6 +1,6 @@
 package com.wioenena.plugins;
 
-import com.hypixel.hytale.server.core.event.events.player.PlayerReadyEvent;
+import com.hypixel.hytale.server.core.event.events.player.PlayerConnectEvent;
 import com.hypixel.hytale.server.core.plugin.JavaPlugin;
 import com.hypixel.hytale.server.core.plugin.JavaPluginInit;
 import com.wioenena.plugins.commands.HelloCommand;
@@ -20,7 +20,7 @@ public class HytalePlugin extends JavaPlugin {
     protected void setup() {
         super.setup();
         this.getCommandRegistry().registerCommand(new HelloCommand("hello", "Example hello command", false));
-        this.getEventRegistry().registerGlobal(PlayerReadyEvent.class, PlayerJoinEvent::onPlayerJoin);
+        this.getEventRegistry().registerGlobal(PlayerConnectEvent.class, PlayerJoinEvent::onPlayerJoin);
         logger.info("Plugin has been set up successfully.");
     }
 }

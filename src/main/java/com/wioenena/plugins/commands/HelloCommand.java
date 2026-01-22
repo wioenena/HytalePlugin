@@ -11,8 +11,10 @@ import com.hypixel.hytale.server.core.universe.world.storage.EntityStore;
 import org.checkerframework.checker.nullness.compatqual.NonNullDecl;
 import org.checkerframework.checker.nullness.compatqual.NullableDecl;
 
+import javax.annotation.Nonnull;
+
 public class HelloCommand extends AbstractPlayerCommand {
-    public HelloCommand(@NullableDecl String name, @NullableDecl String description, boolean requiresConfirmation) {
+    public HelloCommand(@Nonnull String name, @Nonnull String description, boolean requiresConfirmation) {
         super(name, description, requiresConfirmation);
     }
 
